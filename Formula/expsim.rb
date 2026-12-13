@@ -24,10 +24,10 @@ class Expsim < Formula
   def install
     if OS.mac?
       (libexec/"expsim.app").install Dir["*"]
-      bin.install_symlink libexec/"expsim.app/Contents/MacOS/expsim" => "expsim"
+      bin.write_exec_script libexec/"expsim.app/Contents/MacOS/expsim"
     else
       (libexec/"expsim").install Dir["*"]
-      bin.install_symlink libexec/"expsim/bin/expsim" => "expsim"
+      bin.write_exec_script libexec/"expsim/bin/expsim"
     end
   end
 
