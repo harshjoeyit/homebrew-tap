@@ -8,7 +8,7 @@ class Expsim < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/harshjoeyit/expense-simplified/releases/download/v#{version}/expense-simplified-#{version}-macos-arm64.tar.gz"
+      url "https://github.com/harshjoeyit/homebrew-tap/releases/download/v#{version}/expense-simplified-#{version}-macos-arm64.tar.gz"
       sha256 "d813fb527408cc1d157a510d31f1fa8d4d8c6bf8c0f3c2fd73fec13f663c1013"
     end
   end
@@ -16,7 +16,7 @@ class Expsim < Formula
   # Uncomment when Linux releases are enabled:
   # on_linux do
   #   if Hardware::CPU.intel?
-  #     url "https://github.com/harshjoeyit/expense-simplified/releases/download/v#{version}/expense-simplified-#{version}-linux-x64.tar.gz"
+  #     url "https://github.com/harshjoeyit/homebrew-tap/releases/download/v#{version}/expense-simplified-#{version}-linux-x64.tar.gz"
   #     sha256 "SHA256_LINUX_X64"
   #   end
   # end
