@@ -17,6 +17,7 @@ xattr -dr com.apple.quarantine /Applications/expsim.app
 ## Upgrade
 
 ```bash
+brew update
 brew upgrade --cask expsim
 ```
 
