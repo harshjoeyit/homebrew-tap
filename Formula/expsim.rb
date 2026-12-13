@@ -4,12 +4,12 @@
 class Expsim < Formula
   desc "Local-first personal expense tracking"
   homepage "https://github.com/harshjoeyit/expense-simplified"
-  version "VERSION"
+  version "1.0.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/harshjoeyit/expense-simplified/releases/download/v#{version}/expense-simplified-#{version}-macos-arm64.tar.gz"
-      sha256 "SHA256_MACOS_ARM64"
+      sha256 "d813fb527408cc1d157a510d31f1fa8d4d8c6bf8c0f3c2fd73fec13f663c1013"
     end
   end
 
