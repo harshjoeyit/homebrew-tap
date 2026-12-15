@@ -26,7 +26,13 @@ cask "expsim" do
   end
 
   caveats <<~EOS
-    On macOS, expsim is currently unsigned. If Gatekeeper blocks the first launch, run:
-      xattr -dr com.apple.quarantine "#{appdir}/expsim.app"
+
+    expsim is installed! Follow these 2 steps to get started:
+
+    1. Remove the macOS security warning (one-time per install/upgrade):
+         xattr -dr com.apple.quarantine "#{appdir}/expsim.app"
+
+    2. Launch the app:
+         expsim
   EOS
 end
