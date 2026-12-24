@@ -1,0 +1,17 @@
+{
+    "version": "2.5.0",
+    "description": "Local-first CLI for personal expense tracking",
+    "homepage": "https://github.com/harshjoeyit/homebrew-tap",
+    "license": "Proprietary",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/harshjoeyit/homebrew-tap/releases/download/v2.5.0/expense-simplified-2.5.0-windows-x64.zip",
+            "hash": "7f04dc6c0b0d4e9006b1418b0091b9501dd0ad208b50b87f6add7f8a93ba0002",
+            "extract_dir": "expsim"
+        }
+    },
+    "bin": "expsim.exe",
+    "notes": [
+        "expsim binaries are currently unsigned. If Windows SmartScreen warns on first launch, choose 'More info' -> 'Run anyway'."
+    ]
+}
