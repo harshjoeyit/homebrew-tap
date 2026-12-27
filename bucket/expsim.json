@@ -1,12 +1,12 @@
 {
-    "version": "2.9.0",
+    "version": "2.10.0",
     "description": "Local-first CLI for personal expense tracking",
     "homepage": "https://github.com/harshjoeyit/homebrew-tap",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harshjoeyit/homebrew-tap/releases/download/v2.9.0/expense-simplified-2.9.0-windows-x64.zip",
-            "hash": "92e42679ea34c9ce3bb2742beb778a7fa7fd5f21be1341f187f52dd1fe50a4b0",
+            "url": "https://github.com/harshjoeyit/homebrew-tap/releases/download/v2.10.0/expense-simplified-2.10.0-windows-x64.zip",
+            "hash": "b1514928bf026d9cb4474b50603ce44d4634d68d2f798fcb07599cbf70d61e96",
             "extract_dir": "expsim"
         }
     },
