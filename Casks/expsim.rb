@@ -2,8 +2,8 @@
 #   https://github.com/harshjoeyit/expense-simplified/releases
 
 cask "expsim" do
-  version "3.0.0"
-  sha256 "9b2c62c5e07cdf4975c738187baa946e8a1a6e898f1934e47fb30fba28376dd2"
+  version "3.1.0"
+  sha256 "690e82e78d0a4fa7323dd7f69b5493eb3ebf0a9c61c1ed11cc893613e13fcc31"
 
   url "https://github.com/harshjoeyit/homebrew-tap/releases/download/v#{version}/expense-simplified-#{version}-macos-arm64.tar.gz"
   name "expsim"
